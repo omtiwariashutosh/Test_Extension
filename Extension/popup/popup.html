@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Tracker</title>
+    <link rel="stylesheet" href="popup.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="popup-container">
+    <h3 class="title"><i class="fa-solid fa-clock"></i> Attendance Tracker</h3>
+
+    <div class="timer-box">
+        <div id="live-timer">08:00:00</div>
+    </div>
+
+    <div class="btn-row">
+        <button id="check-btn" class="btn green">
+            <i class="fa-regular fa-circle-check"></i> Check In
+        </button>
+
+        <button id="report-btn" class="btn blue">
+            <i class="fa-solid fa-file-lines"></i> Report
+        </button>
+    </div>
+
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>

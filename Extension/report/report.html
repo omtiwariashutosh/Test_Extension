@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendance Report</title>
+<link rel="stylesheet" href="report.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<div class="container">
+    <h1><i class="fas fa-clock"></i> Attendance Report</h1>
+
+    <div class="info-row">
+        <div class="info-box">
+            <h4>Total Working Hours</h4>
+            <h3 id="total-hours">00:00:00</h3>
+        </div>
+        <div class="info-box">
+            <h4>Total Break Time</h4>
+            <h3 id="total-break">00:00:00</h3>
+        </div>
+        <div class="info-box">
+            <h4>Working Hours Left</h4>
+            <h3 id="working-hours">08:00:00</h3>
+        </div>
+        <button id="reset-btn" class="btn reset"><i class="fa-solid fa-arrows-rotate"></i> Reset</button>
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Check In</th>
+                    <th>Check Out</th>
+                    <th>Worked Time</th>
+                    <th>Break Time</th>
+                </tr>
+            </thead>
+        </table>
+    
+        <div class="tbody-wrapper">
+            <table>
+                <tbody id="history-body"></tbody>
+            </table>
+        </div>
+    </div>
+    
+</div>
+<script src="report.js"></script>
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>

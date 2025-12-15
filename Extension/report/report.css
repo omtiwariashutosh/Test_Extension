@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f5f6fa;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+h1 i {
+    color: #007bff;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.info-box {
+    flex: 1;
+    margin: 5px;
+    background: #eef2f7;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.info-box h3 {
+    margin-top: 8px;
+    font-size: 24px;
+}
+
+#total-hours {
+    color: #007bff;
+    font-weight: bold;
+    font-size: 28px;
+}
+
+#working-hours {
+    color: #dc3545;
+    font-weight: bold;
+    font-size: 28px;
+}
+
+.btn.reset {
+    background: #dc3545;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    position: absolute;
+    bottom: -80px;
+    left: 80%;
+    transform: translateX(-50%);
+}
+
+.table-container {
+    margin-top: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #f1f1f1;
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+}
+
+.tbody-wrapper {
+    flex: 1;
+    overflow-y: auto;
+}
+
+tbody {
+    display: block;
+    width: 100%;
+}
+
+tbody tr {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .info-box h3 {
+        font-size: 20px;
+    }
+
+    #total-hours,
+    #working-hours {
+        font-size: 22px;
+    }
+
+    .btn.reset {
+        left: 50%;
+        padding: 10px 25px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .info-row {
+        flex-direction: column;
+    }
+
+    .info-box {
+        width: 100%;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .btn.reset {
+        bottom: -70px;
+        font-size: 15px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
